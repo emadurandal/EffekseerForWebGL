@@ -4,11 +4,18 @@
 - [Effekseer main repository](https://github.com/effekseer/Effekseer)
 - [Changes](CHANGES)
 
+We start to implemenet new version here. It supports WebGPU and WebGL
+- [EffekseerForWeb](https://github.com/effekseer/EffekseerForWeb)
+
 # Demo
 
 - [Demo](https://effekseer.github.io/EffekseerForWebGL/Sample/index.html)
 
 # Download
+
+- [1.80.8](https://github.com/effekseer/Effekseer/releases/download/1808/EffekseerForWebGL1.80.8.zip)
+
+- [1.80.3](https://github.com/effekseer/Effekseer/releases/download/1803/EffekseerForWebGL1.80.3.zip)
 
 - [1.70e](https://github.com/effekseer/EffekseerForWebGL/releases/download/170e/EffekseerForWebGL170e.zip)
 
@@ -121,3 +128,25 @@ For more information
 - [How to use](docs/HowToUse.md)
 
 - [How to build](docs/HowToBuild.md)
+
+## CI build (emsdk 1.38.11)
+
+This matches the GitHub Actions workflow in `.github/workflows/emsdk-1.38.11.yml`.
+
+```
+git submodule update --init --depth 1
+git clone https://github.com/emscripten-core/emsdk.git -b 3.1.19 --depth 1
+./emsdk/emsdk install sdk-fastcomp-tag-1.38.11-64bit
+bash scripts/build_emsdk_1_38_11.sh
+```
+
+## CI build (emsdk 2.0.19)
+
+This matches the GitHub Actions workflow in `.github/workflows/emsdk-2.0.19.yml`.
+
+```
+git submodule update --init --depth 1
+git clone --depth 1 https://github.com/emscripten-core/emsdk.git
+./emsdk/emsdk install sdk-2.0.19-64bit
+bash scripts/build_emsdk_2_0_19.sh
+```
